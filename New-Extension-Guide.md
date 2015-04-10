@@ -1,13 +1,54 @@
 New Extension Guide
 -------------------
 
-### See [[Extensions Naming]]
+### Naming
+
+See [[Extensions Naming]].
+Determine for yourself:
+- Package Type: yii2 extension, hisite/hipanel plugin, site/api
+- Package Name
+- Package Title
+- Namespace
 
 ### README
 
+Should be minimal: title, shortest description and link to Wiki.
+
 ### LICENSE
+
+Only thing to change is first line. Variants:
+- yii2 extension: This Yii 2 extension is free software.
+- hipanel plugin: The HiPanel and its modules are free software.
+- other plugin: The $project, HiPanel and its modules are free software.
 
 ### .gitignore
 
-### Composer.json
+Just copy.
+
+### composer.json
+
+Thoroughly look through example.
+All the data must be filled with thought!
+
+### Folders and files
+
+Think of staying small - without subfolders.
+
+### GitHub
+
+Be sure to put name and title exactly as you determined.
+
+```sh
+git add .
+git commit -am inited
+git remote add origin git@github.com:hiqdev/yii2-higrid.git
+git push -u origin master
+```
+
+Write documentation to Wiki. For the moment we are using GitHub Wiki.
+Don''t forget to mention that the project is the part of HiPanel or something.
+
+### Packagist
+
+### HiQDev site
 

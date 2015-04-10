@@ -11,6 +11,7 @@
 | [[hiqdev/hipanelcom]]                                                     | site           | hipanelcom           | У того что является сайтом, в названии пакета должны быть только буквы и цифры. Чтобы можно было делать dev-сайты. Например: sol-panelcom-master
 | **hiPanel** |
 | [[hiqdev/hipanel]]                                                        | site           | hipanel              | Свой неймспейс
+| [[hiqdev/yii2-higrid]]                                                    | yii2 extension | hiqdev/higrid        | Не плагин к панели, поэтому не hipanel
 | [[hiqdev/hipanel-ajenti]]                                                 | plugin         | hipanel/ajenti       | Только плагины к hipanel должны начинаться с hipanel
 | [[hiqdev/hipanel-module-cdn]]                                             | module plugin  | hipanel/ modules/cdn | Используем module/s чтобы показать что это модуль
 | [[hiqdev/hipanel-theme-ah]]                                               | theme plugin   | hipanel/ themes/ah   | Темы для сайта и панели несовместимые, но тема для панели должна наследовать тему для сайта. Брать оттуда логотип и т.д.
