@@ -6,33 +6,33 @@
 | [[hisite-theme-ah-ny]]                                                    | theme plugin   | hisite/ themes/ah/ny | Темы должны наследоваться
 | [hiqdev/yii2-menu-manager](https://github.com/hiqdev/yii2-menu-manager)   | yii2 extension | hiqdev/ menumanager  | В yii2 все неймспейсы маленькими буквами без подчерков. Возможно в этом что-то есть. Несмотря на то, что PHP позволяет.
 | [hiqdev/yii2-theme-manager](https://github.com/hiqdev/yii2-theme-manager) | yii2 extension | hiqdev/ thememanager |
-| [[yii2-hicart]]                                                           | yii2 extension | hiqdev/ hicart       |
+| [[yii2-hicart]]                                                           | yii2 extension | hiqdev/hicart        |
 | **hiPanel.com** |
 | [[hipanelcom]]                                                            | site           | hipanelcom           | У того что является сайтом, в названии пакета должны быть только буквы и цифры. Чтобы можно было делать dev-сайты. Например: sol-panelcom-master
 | **hiPanel** |
 | [[hipanel]]                                                               | site           | hipanel              | Свой неймспейс
-| [[hipanel-ajenti]]                                                        | plugin         | hipanel/ ajenti      | Только плагины к hipanel должны начинаться с hipanel
+| [[hipanel-ajenti]]                                                        | plugin         | hipanel/ajenti       | Только плагины к hipanel должны начинаться с hipanel
 | [[hipanel-module-cdn]]                                                    | module plugin  | hipanel/ modules/cdn | Используем module/s чтобы показать что это модуль
 | [[hipanel-theme-ah]]                                                      | theme plugin   | hipanel/ themes/ah   | Темы для сайта и панели несовместимые, но тема для панели должна наследовать тему для сайта. Брать оттуда логотип и т.д.
 | owner/hipanel-coolstuff                                                   | foreign plugin | owner/coolstuff      | Плагин от сторонних разработчиков. Имя начинается с hipanel потому что это плагин, но неймспейс на их усмотрение, не hipanel
 | **hiApi** |
 | [[hiqdev/yii2-hiapi]]                                                     | yii2 extension | hiqdev/ hiapi        | Не плагин к панели, поэтому не hipanel
 | [[hiqdev/yii2-hiresource]]                                                | yii2 extension | hiqdev/ hiresource   | Думать над названием ...
-| [[hiqdev/hiapi-tool-evo]]                                                 | tool           | hiapi/ tools/evo     |
+| [[hiqdev/hiapi-tool-evo]]                                                 | tool           | hiapi/tools/evo      |
 | **hi3a** |
 | [[hiqdev/hi3a]]                                                           | api            | hi3a                 | Свой неймспейс
 | [[hiqdev/hi3a-site]]                                                      | api            | hi3a/...             | hi3a/frontend, backend, ...
-| [[hiqdev/yii2-hi3a-authclient]]                                           | yii2 extension | hi3a/ authclient     | Независимое yii2 расширение, может быть использовано за пределами hi3a - поэтому начинается с yii2. Но это часть hi3a - поэтому неймспейс под hi3a, хотя на самом деле используется не в hi3a, а в панели
-| [[hiqdev/yii2-abac]]                                                      | yii2 extension | hi3a/ abac           | Тоже часть hi3a, но может использоваться и за его пределами, поэтому - yii2 extension, с перспективой войти в ядро yii2
+| [[hiqdev/yii2-hi3a-authclient]]                                           | yii2 extension | hi3a/authclient      | Независимое yii2 расширение, может быть использовано за пределами hi3a - поэтому начинается с yii2. Но это часть hi3a - поэтому неймспейс под hi3a, хотя на самом деле используется не в hi3a, а в панели
+| [[hiqdev/yii2-abac]]                                                      | yii2 extension | hi3a/abac            | Тоже часть hi3a, но может использоваться и за его пределами, поэтому - yii2 extension, с перспективой войти в ядро yii2
 | **hiBilling** |
-| [[hiqdev/hibilling]]                                                      | api            | hiapi/ hibilling     |
+| [[hiqdev/hibilling]]                                                      | api            | hiapi/hibilling      |
 | **hiDomains** |
-| [[hiqdev/hidomains]]                                                      | api            | hiapi/ hidomains     |
-| [[hiqdev/hiapi-tool-r01]]                                                 | tool           | hiapi/ tools/r01     |
-| [[hiqdev/hiapi-tool-enom]]                                                | tool           | hiapi/ tools/enom    |
+| [[hiqdev/hidomains]]                                                      | api            | hiapi/hidomains      |
+| [[hiqdev/hiapi-tool-r01]]                                                 | tool           | hiapi/tools/r01      |
+| [[hiqdev/hiapi-tool-enom]]                                                | tool           | hiapi/tools/enom     |
 | **hiServers** |
-| [[hiqdev/hiservers]]                                                      | api            | hiapi/ hiservers     |
-| [[hiqdev/hiapi-tool-ah]]                                                  | tool           | hiapi/ tools/ah      |
+| [[hiqdev/hiservers]]                                                      | api            | hiapi/hiservers      |
+| [[hiqdev/hiapi-tool-ah]]                                                  | tool           | hiapi/tools/ah       |
 | [[hiqdev/hiapi-tool-amazon]]                                              | tool           | hiapi/ tools/amazon  |
 | **hiHosting** |
-| [[hiqdev/hihosting]]                                                      | api            | hiapi/ hosting       |
+| [[hiqdev/hihosting]]                                                      | api            | hiapi/hosting        |
