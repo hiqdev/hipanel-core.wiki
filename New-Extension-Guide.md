@@ -1,6 +1,3 @@
-New Extension Guide
--------------------
-
 ### Naming
 
 See [[Extensions Naming]].
