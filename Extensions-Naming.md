@@ -2,7 +2,7 @@ Extensions naming
 -----------------
 
 | Package | Type | NameSpace | Comments |
-|:-------:|:----:|:---------:|:--------:|
+|:--------|:----:|:---------:|:--------:|
 | **=== hiSite ===** |
 | [hisite](https://github.com/hiqdev/hisite/wiki) | site           | hisite                   | Свой неймспейс                                                   |
 | [[hiqdev/hisite-theme-ah]]    | theme plugin   | hisite/themes/ah         | Используем theme/s чтобы показать что это тема интерфейса        |
