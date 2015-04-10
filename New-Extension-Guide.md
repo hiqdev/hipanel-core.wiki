@@ -1,4 +1,4 @@
-### Naming
+#### Naming #########################################################
 
 See [[Extensions Naming]].
 Determine for yourself:
@@ -7,22 +7,22 @@ Determine for yourself:
 - Package Title
 - Namespace
 
-### README
+#### README ##########################################################
 
 Should be minimal: title, shortest description and link to Wiki.
 
-### LICENSE
+#### LICENSE ########################################################
 
 Only thing to change is first line. Variants:
 - yii2 extension: This Yii 2 extension is free software.
 - hipanel plugin: The HiPanel and its modules are free software.
 - other plugin: The $project, HiPanel and its modules are free software.
 
-### .gitignore
+#### .gitignore #####################################################
 
 Just copy.
 
-### composer.json
+#### composer.json ##################################################
 
 Thoroughly look through example.
 All the data must be filled with thought!
@@ -31,7 +31,7 @@ All the data must be filled with thought!
 
 Think of staying small - without subfolders.
 
-### GitHub
+#### GitHub #########################################################
 
 Be sure to put name and title exactly as you determined.
 
@@ -45,7 +45,7 @@ git push -u origin master
 Write documentation to Wiki. For the moment we are using GitHub Wiki.
 Don''t forget to mention that the project is the part of HiPanel or something.
 
-### Packagist
+#### Packagist ######################################################
 
-### HiQDev site
+#### HiQDev site ####################################################
 
