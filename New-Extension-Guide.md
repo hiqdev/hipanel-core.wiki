@@ -9,7 +9,8 @@ Determine for yourself:
 
 #### README ##########################################################
 
-Should be minimal: title, shortest description and link to Wiki.
+Be minimal: title, shortest possible description and link to Wiki.
+Put all you want to say to wiki. DRY.
 
 #### LICENSE ########################################################
 
