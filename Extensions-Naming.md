@@ -6,14 +6,14 @@
 | [[hisite-theme-ah-ny]]                                                    | theme plugin   | hisite/ themes/ah/ny | Темы должны наследоваться
 | [hiqdev/yii2-menu-manager](https://github.com/hiqdev/yii2-menu-manager)   | yii2 extension | hiqdev/ menumanager  | В yii2 все неймспейсы маленькими буквами без подчерков. Возможно в этом что-то есть. Несмотря на то, что PHP позволяет.
 | [hiqdev/yii2-theme-manager](https://github.com/hiqdev/yii2-theme-manager) | yii2 extension | hiqdev/ thememanager |
-| [[yii2-hicart]]                                                           | yii2 extension | hiqdev/hicart        |
+| [[hiqdev/yii2-hicart]]                                                    | yii2 extension | hiqdev/hicart        |
 | **hiPanel.com** |
-| [[hipanelcom]]                                                            | site           | hipanelcom           | У того что является сайтом, в названии пакета должны быть только буквы и цифры. Чтобы можно было делать dev-сайты. Например: sol-panelcom-master
+| [[hiqdev/hipanelcom]]                                                     | site           | hipanelcom           | У того что является сайтом, в названии пакета должны быть только буквы и цифры. Чтобы можно было делать dev-сайты. Например: sol-panelcom-master
 | **hiPanel** |
-| [[hipanel]]                                                               | site           | hipanel              | Свой неймспейс
-| [[hipanel-ajenti]]                                                        | plugin         | hipanel/ajenti       | Только плагины к hipanel должны начинаться с hipanel
-| [[hipanel-module-cdn]]                                                    | module plugin  | hipanel/ modules/cdn | Используем module/s чтобы показать что это модуль
-| [[hipanel-theme-ah]]                                                      | theme plugin   | hipanel/ themes/ah   | Темы для сайта и панели несовместимые, но тема для панели должна наследовать тему для сайта. Брать оттуда логотип и т.д.
+| [[hiqdev/hipanel]]                                                        | site           | hipanel              | Свой неймспейс
+| [[hiqdev/hipanel-ajenti]]                                                 | plugin         | hipanel/ajenti       | Только плагины к hipanel должны начинаться с hipanel
+| [[hiqdev/hipanel-module-cdn]]                                             | module plugin  | hipanel/ modules/cdn | Используем module/s чтобы показать что это модуль
+| [[hiqdev/hipanel-theme-ah]]                                               | theme plugin   | hipanel/ themes/ah   | Темы для сайта и панели несовместимые, но тема для панели должна наследовать тему для сайта. Брать оттуда логотип и т.д.
 | owner/hipanel-coolstuff                                                   | foreign plugin | owner/coolstuff      | Плагин от сторонних разработчиков. Имя начинается с hipanel потому что это плагин, но неймспейс на их усмотрение, не hipanel
 | **hiApi** |
 | [[hiqdev/yii2-hiapi]]                                                     | yii2 extension | hiqdev/ hiapi        | Не плагин к панели, поэтому не hipanel
