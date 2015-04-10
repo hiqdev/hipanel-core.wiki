@@ -1,10 +1,10 @@
 Extensions naming
 -----------------
 
-|   Package                     |   Type         |   NameSpace              |   Comments                                                       |
-|:-----------------------------:|:--------------:|:------------------------:|:----------------------------------------------------------------:|
-| ** === hiSite === ** |
-| [[hiqdev/hisite]]             | site           | hisite                   | Свой неймспейс                                                   |
+| Package | Type | NameSpace | Comments |
+|:-------:|:----:|:---------:|:--------:|
+| **=== hiSite ===** |
+| [hisite](https://github.com/hiqdev/hisite/wiki) | site           | hisite                   | Свой неймспейс                                                   |
 | [[hiqdev/hisite-theme-ah]]    | theme plugin   | hisite/themes/ah         | Используем theme/s чтобы показать что это тема интерфейса        |
 | [[hiqdev/hisite-theme-ah-ny]] | theme plugin   | hisite/themes/ah/ny      | Темы должны наследоваться                                        |
 | [[hiqdev/yii2-theme-manager]] | yii2-extension | hiqdev/thememanager      | В yii2 все неймспейсы маленькими буквами без подчерков. Возможно в этом что-то есть. Несмотря на то, что PHP позволяет.  |
