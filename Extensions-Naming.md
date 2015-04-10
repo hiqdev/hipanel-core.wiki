@@ -1,20 +1,19 @@
 Extensions naming
 -----------------
 
-|_. Package                     |_. Type         |_. NameSpace              |_. Comments                                                       |
+|   Package                     |   Type         |   NameSpace              |   Comments                                                       |
 |:-----------------------------:|:--------------:|:------------------------:|:----------------------------------------------------------------:|
 | ** === hiSite === ** |
 | [[hiqdev/hisite]]             | site           | hisite                   | Свой неймспейс                                                   |
 | [[hiqdev/hisite-theme-ah]]    | theme plugin   | hisite/themes/ah         | Используем theme/s чтобы показать что это тема интерфейса        |
 | [[hiqdev/hisite-theme-ah-ny]] | theme plugin   | hisite/themes/ah/ny      | Темы должны наследоваться                                        |
-| [[hiqdev/yii2-theme-manager]] | yii2-extension | hiqdev/thememanager      | В yii2 все неймспейсы маленькими буквами без подчерков.
-                                                                              Возможно в этом что-то есть. Несмотря на то, что PHP позволяет.  |
+| [[hiqdev/yii2-theme-manager]] | yii2-extension | hiqdev/thememanager      | В yii2 все неймспейсы маленькими буквами без подчерков. Возможно в этом что-то есть. Несмотря на то, что PHP позволяет.  |
 | [[hiqdev/yii2-hicart]]        | yii2-extension | hiqdev/hicart            |                                                                  |
-|_\4<. === hiPanel.com ===                                                                                                                     |
+| ** === hiPanel.com === ** |
 | [[hiqdev/hipanelcom]]         | site           | hipanelcom               | У того что является сайтом, в названии пакета должны быть только
                                                                               буквы и цифры. Чтобы можно было делать dev-сайты.
                                                                               Например: sol-panelcom-master                                    |
-|_\4<. === hiPanel ===                                                                                                                         |
+| ** === hiPanel === ** |
 | [[hiqdev/hipanel]]            | site           | hipanel                  | Свой неймспейс                                                   |
 | [[hiqdev/hipanel-ajenti]]     | plugin         | hipanel/ajenti           | Только плагины к hipanel должны начинаться с hipanel             |
 | [[hiqdev/hipanel-module-cdn]] | module plugin  | hipanel/modules/client   | Используем module/s чтобы показать что это модуль                |

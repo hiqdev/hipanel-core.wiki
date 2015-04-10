@@ -1,7 +1,7 @@
-New extension guide
+New Extension Guide
 -------------------
 
-### See [[Naming]]
+### See [[Extensions Naming]]
 
 ### README
 
@@ -9,4 +9,5 @@ New extension guide
 
 ### .gitignore
 
-### Composer.json 
+### Composer.json
+
