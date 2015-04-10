@@ -31,6 +31,13 @@ All the data must be filled with thought!
 ### Folders and files
 
 Think of staying small - without subfolders.
+Edit your files. And git it:
+
+```sh
+git init
+git add .
+git commit -am inited
+```
 
 #### GitHub #########################################################
 
@@ -48,5 +55,10 @@ Don''t forget to mention that the project is the part of HiPanel or something.
 
 #### Packagist ######################################################
 
+Add and setup hook to autoupdate.
+
 #### HiQDev site ####################################################
+
+Url on the site going to be:
+https://hiqdev.com/package-name
 
