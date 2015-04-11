@@ -3,7 +3,7 @@
 See [[Naming]].  
 See example extension: [yii2-hi3a-authclient](https://github.com/hiqdev/yii2-hi3a-authclient).
 
-Determine for yourself:
+**Determine for yourself:**
 - Package Type: yii2 extension, hisite/hipanel plugin, site/api
 - Package Name
 - Package Title
@@ -16,7 +16,7 @@ Put all you want to say to wiki. DRY.
 
 #### LICENSE ########################################################
 
-Copy. Only thing to change is first line. Variants:
+Copy. Only thing to change is the first line. Variants:
 - yii2 extension: This Yii 2 extension is free software.
 - hipanel plugin: The HiPanel and its modules are free software.
 - other plugin: The $project, HiPanel and its modules are free software.
