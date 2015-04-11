@@ -1,6 +1,7 @@
 #### Naming #########################################################
 
 See [[Extensions Naming]].
+See example extension: [yii2-hi3a-authclient](https://github.com/hiqdev/yii2-hi3a-authclient);
 Determine for yourself:
 - Package Type: yii2 extension, hisite/hipanel plugin, site/api
 - Package Name
@@ -14,24 +15,34 @@ Put all you want to say to wiki. DRY.
 
 #### LICENSE ########################################################
 
-Only thing to change is first line. Variants:
+Copy. Only thing to change is first line. Variants:
 - yii2 extension: This Yii 2 extension is free software.
 - hipanel plugin: The HiPanel and its modules are free software.
 - other plugin: The $project, HiPanel and its modules are free software.
 
 #### .gitignore #####################################################
 
-Just copy.
+Usually just copy.
 
 #### composer.json ##################################################
 
 Thoroughly look through example.
-All the data must be filled with thought!
+All the fields must be filled according to example.
 
 ### Folders and files
 
 Think of staying small - without subfolders.
-Edit your files. And git it:
+Edit your files. Don''t forget copyright header in **EVERY** file:
+
+```php
+/**
+ * @link http://hiqdev.com/PACKAGE-NAME
+ * @copyright Copyright (c) 2014 HiQDev
+ * @license http://hiqdev.com/PACKAGE-NAME/license
+ */
+```
+
+Commit your files to git:
 
 ```sh
 git init
@@ -60,5 +71,5 @@ Add and setup hook to autoupdate.
 #### HiQDev site ####################################################
 
 Url on the site going to be:
-https://hiqdev.com/package-name
+https://hiqdev.com/PACKAGE-NAME
 
