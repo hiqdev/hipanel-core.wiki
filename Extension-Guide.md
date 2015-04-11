@@ -1,7 +1,8 @@
 #### Naming #########################################################
 
-See [[Extensions Naming]].
-See example extension: [yii2-hi3a-authclient](https://github.com/hiqdev/yii2-hi3a-authclient);
+See [[Naming]].  
+See example extension: [yii2-hi3a-authclient](https://github.com/hiqdev/yii2-hi3a-authclient).
+
 Determine for yourself:
 - Package Type: yii2 extension, hisite/hipanel plugin, site/api
 - Package Name
