@@ -32,7 +32,7 @@ All the fields must be filled according to example.
 
 ### Folders and files
 
-Think of staying small - without subfolders.
+Think of staying small - without subfolders.  
 Edit your files. Don''t forget copyright header in **EVERY** file:
 
 ```php
