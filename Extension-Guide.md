@@ -37,9 +37,9 @@ Edit your files. Don''t forget copyright header in **EVERY** file:
 
 ```php
 /**
- * @link http://hiqdev.com/PACKAGE-NAME
- * @copyright Copyright (c) 2014 HiQDev
+ * @link    http://hiqdev.com/PACKAGE-NAME
  * @license http://hiqdev.com/PACKAGE-NAME/license
+ * @copyright Copyright (c) 2014 HiQDev
  */
 ```
 
