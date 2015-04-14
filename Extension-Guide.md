@@ -58,7 +58,7 @@ Be sure to put name and title exactly as you determined.
 ```sh
 git add .
 git commit -am inited
-git remote add origin git@github.com:hiqdev/yii2-higrid.git
+git remote add origin git@github.com:hiqdev/PACKAGE-NAME.git
 git push -u origin master
 ```
 
