@@ -11,7 +11,7 @@ See example extension: [yii2-hi3a-authclient](https://github.com/hiqdev/yii2-hi3
 
 #### README ##########################################################
 
-Be minimal: title, shortest possible description and link to Wiki.
+Be minimal: title, shortest possible description and link to Wiki.  
 Put all you want to say to wiki. DRY.
 
 #### LICENSE ########################################################
