@@ -1,7 +1,7 @@
 HiPanel - Next Generation Control Panel
 ---------------------------------------
 
-- [[Architecture]] 
+- [[Architecture]]
 
 ### Installation
 
