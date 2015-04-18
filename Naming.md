@@ -24,7 +24,7 @@
 | [[hiqdev/hi3a]]                                                           | api            | hi3a                 | Свой неймспейс
 | [[hiqdev/hi3a-site]]                                                      | api            | hi3a/...             | hi3a/frontend, backend, ...
 | [[hiqdev/yii2-hi3a-authclient]]                                           | yii2 extension | hi3a/authclient      | Независимое yii2 расширение, может быть использовано за пределами hi3a - поэтому начинается с yii2. Но это часть hi3a - поэтому неймспейс под hi3a, хотя на самом деле используется не в hi3a, а в панели
-| [[hiqdev/yii2-abac]]                                                      | yii2 extension | hi3a/abac            | Тоже часть hi3a, но может использоваться и за его пределами, поэтому - yii2 extension, с перспективой войти в ядро yii2
+| [[hiqdev/yii2-abac]]                                                      | yii2 extension | hiqdev/abac          | Тоже часть hi3a, но может использоваться и за его пределами, поэтому - yii2 extension, с перспективой войти в ядро yii2
 | **hiBilling** |
 | [[hiqdev/hibilling]]                                                      | api            | hiapi/hibilling      |
 | **hiDomains** |
