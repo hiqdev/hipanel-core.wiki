@@ -4,8 +4,8 @@
 | [hiqdev/hisite](https://github.com/hiqdev/hisite/wiki)                    | site           | hisite               | Свой неймспейс
 | [[hisite-theme-ah]]                                                       | theme plugin   | hisite/ themes/ah    | Используем theme/s чтобы показать что это тема интерфейса
 | [[hisite-theme-ah-ny]]                                                    | theme plugin   | hisite/ themes/ah/ny | Темы должны наследоваться
-| [hiqdev/yii2-menu-manager](https://github.com/hiqdev/yii2-menu-manager)   | yii2 extension | hiqdev/ menumanager  | В yii2 все неймспейсы маленькими буквами без подчерков. Возможно в этом что-то есть. Несмотря на то, что PHP позволяет.
-| [hiqdev/yii2-theme-manager](https://github.com/hiqdev/yii2-theme-manager) | yii2 extension | hiqdev/ thememanager |
+| [hiqdev/yii2-menumanager](https://github.com/hiqdev/yii2-menumanager)     | yii2 extension | hiqdev/ menumanager  | В yii2 все неймспейсы маленькими буквами без подчерков. Возможно в этом что-то есть. Несмотря на то, что PHP позволяет.
+| [hiqdev/yii2-thememanager](https://github.com/hiqdev/yii2-thememanager)   | yii2 extension | hiqdev/ thememanager |
 | [[hiqdev/yii2-hicart]]                                                    | yii2 extension | hiqdev/hicart        |
 | **hiPanel.com** |
 | [[hiqdev/hipanelcom]]                                                     | site           | hipanelcom           | У того что является сайтом, в названии пакета должны быть только буквы и цифры. Чтобы можно было делать dev-сайты. Например: sol-panelcom-master
